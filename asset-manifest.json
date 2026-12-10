@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/learn-english/static/css/main.d61e6bbd.css",
-    "main.js": "/learn-english/static/js/main.77f68c0f.js",
+    "main.css": "/learn-english/static/css/main.8f60243d.css",
+    "main.js": "/learn-english/static/js/main.97889d00.js",
     "static/media/thuy-nga2.jpeg": "/learn-english/static/media/thuy-nga2.3e79f3ded73cc69562c6.jpeg",
     "static/media/thuy-nga1.jpeg": "/learn-english/static/media/thuy-nga1.7ab70874ccfc7b0ab7a9.jpeg",
     "index.html": "/learn-english/index.html",
-    "main.d61e6bbd.css.map": "/learn-english/static/css/main.d61e6bbd.css.map",
-    "main.77f68c0f.js.map": "/learn-english/static/js/main.77f68c0f.js.map"
+    "main.8f60243d.css.map": "/learn-english/static/css/main.8f60243d.css.map",
+    "main.97889d00.js.map": "/learn-english/static/js/main.97889d00.js.map"
   },
   "entrypoints": [
-    "static/css/main.d61e6bbd.css",
-    "static/js/main.77f68c0f.js"
+    "static/css/main.8f60243d.css",
+    "static/js/main.97889d00.js"
   ]
 }
