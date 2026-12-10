@@ -1,4 +1,5 @@
 import './listVocal.css'
+import { typeClass, typeLabel } from '../../utils/common'
 
 function ListVocal({ data, language, onPick, activeId }) {
     if (!data.length) {
@@ -9,6 +10,11 @@ function ListVocal({ data, language, onPick, activeId }) {
         <ul className="list_vocal">
             {data.map((vocal, index) => {
                 const label = vocal[language] || "—"
+                const forms = vocal.focusId
+                    ? [vocal]
+                    : (vocal.members?.length ? vocal.members : [vocal])
+                const typed = forms.filter((member) => member.type)
+                const short = typed.length > 1
                 const active = activeId !== undefined && activeId !== null && String(vocal._id) === String(activeId)
                 return (
                     <li key={vocal._id || `${label}-${index}`}>
@@ -18,7 +24,19 @@ function ListVocal({ data, language, onPick, activeId }) {
                             onClick={() => onPick(vocal)}
                         >
                             <span className="word">{label}</span>
-                            {vocal.type ? <span className="type">{vocal.type}</span> : null}
+                            {typed.length ? (
+                                <span className="types">
+                                    {typed.map((member) => (
+                                        <span
+                                            key={member._id}
+                                            className={typeClass(member.type)}
+                                            title={member.type}
+                                        >
+                                            {typeLabel(member.type, short)}
+                                        </span>
+                                    ))}
+                                </span>
+                            ) : null}
                         </button>
                     </li>
                 )

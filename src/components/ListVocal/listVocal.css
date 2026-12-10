@@ -2,14 +2,14 @@
     flex: 1;
     width: 100%;
     min-height: 280px;
-    max-height: calc(100vh - 390px);
+    max-height: calc(100vh - 430px);
     margin: 0;
-    padding: 4px;
+    padding: 6px;
     overflow: auto;
     list-style: none;
     border: 1px solid var(--line);
-    border-radius: 16px;
-    background: #fff;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.92);
 }
 
 .list-empty {
@@ -21,7 +21,7 @@
     margin: 0;
     padding: 24px;
     border: 1px dashed var(--line);
-    border-radius: 16px;
+    border-radius: 18px;
     color: var(--muted);
     text-align: center;
 }
@@ -32,40 +32,39 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    padding: 9px 10px;
+    padding: 10px 12px;
     border: 0;
-    border-radius: 10px;
+    border-radius: 12px;
     background: transparent;
     color: inherit;
     text-align: left;
 }
 
 .list_vocal li button:hover {
-    background: #f6f1e6;
+    background: #eaf8f1;
 }
 
 .list_vocal li button.is-active {
-    background: #e7f3ee;
+    background: linear-gradient(180deg, #dff7ec 0%, #d3f1e4 100%);
     color: var(--teal-deep);
+    box-shadow: inset 0 0 0 1px rgba(47, 191, 147, 0.28);
 }
 
 .list_vocal .word {
+    flex: 1;
+    min-width: 0;
     font-weight: 700;
     line-height: 1.3;
+    overflow-wrap: anywhere;
 }
 
-.list_vocal .type {
+.list_vocal .types {
     flex: none;
-    max-width: 46%;
-    padding: 2px 8px;
-    border-radius: 999px;
-    background: var(--chip);
-    color: var(--muted);
-    font-size: 11px;
-    font-weight: 700;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px;
+    max-width: 42%;
 }
 
 .list_vocal::-webkit-scrollbar {
@@ -74,11 +73,11 @@
 
 .list_vocal::-webkit-scrollbar-thumb {
     border-radius: 999px;
-    background: #c9bfae;
+    background: #b7d8c8;
 }
 
 .list_vocal::-webkit-scrollbar-thumb:hover {
-    background: #1f6f5b;
+    background: var(--teal);
 }
 
 @media (max-width: 740px) {

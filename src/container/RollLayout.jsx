@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 import HeartFly from '../components/HeartFly/HeartFly';
 import img1 from '../image/thuy-nga1.jpeg'
 import img2 from '../image/thuy-nga2.jpeg'
+import { groupWords } from '../utils/common';
 
 function RollLayout({
     __setLanguage,
@@ -23,6 +24,7 @@ function RollLayout({
     _restoreRemoved,
 }) {
     const [query, setQuery] = useState("")
+    const [expandTypes, setExpandTypes] = useState(false)
     const visibleRef = useRef([])
     const languageRef = useRef(__language)
     const setLanguageRef = useRef(__setLanguage)
@@ -31,13 +33,24 @@ function RollLayout({
     const lastIdRef = useRef(null)
 
     const needle = query.trim().toLowerCase()
-    const visible = needle
-        ? __dataList.filter((vocal) =>
-            [vocal.en, vocal.vi, vocal.type].some((value) =>
-                String(value || "").toLowerCase().includes(needle)
-            )
+    const matches = (vocal) =>
+        [vocal.en, vocal.vi, vocal.type, vocal.group].some((value) =>
+            String(value || "").toLowerCase().includes(needle)
         )
-        : __dataList
+    const visible = groupWords(__dataList).flatMap((group) => {
+        if (expandTypes) {
+            return group.members
+                .filter((member) => !needle || matches(member))
+                .map((member) => ({
+                    ...member,
+                    members: group.members,
+                    focusId: member._id,
+                }))
+        }
+        if (needle && !group.members.some(matches)) return []
+        const hit = needle ? group.members.find(matches) : group.members[0]
+        return [{ ...group, en: hit.en, vi: hit.vi, type: hit.type, focusId: null }]
+    })
 
     visibleRef.current = visible
     languageRef.current = __language
@@ -65,6 +78,30 @@ function RollLayout({
         lastIdRef.current = vocal._id
         __setVocal(vocal)
         __setMeaning(false)
+    }
+
+    const toggleExpand = () => {
+        setExpandTypes((on) => {
+            const next = !on
+            if (__vocal) {
+                const group = groupWords(__dataList).find((item) =>
+                    item.members.some((member) =>
+                        String(member._id) === String(__vocal._id) ||
+                        (__vocal.members || []).some((saved) => String(saved._id) === String(member._id))
+                    )
+                )
+                if (group) {
+                    const member = group.members.find((item) =>
+                        String(item._id) === String(__vocal.focusId || __vocal._id)
+                    ) || group.members[0]
+                    __setVocal(next
+                        ? { ...member, members: group.members, focusId: member._id }
+                        : { ...group, focusId: null })
+                    __setMeaning(false)
+                }
+            }
+            return next
+        })
     }
 
     const loadSheet = () => {
@@ -148,6 +185,15 @@ function RollLayout({
                     onChange={(e) => setQuery(e.target.value)}
                 />
 
+                <button
+                    type="button"
+                    className={expandTypes ? "expand-types is-on" : "expand-types"}
+                    aria-pressed={expandTypes}
+                    onClick={toggleExpand}
+                >
+                    Expand type words
+                </button>
+
                 <ListVocal
                     data={visible}
                     language={__language}
@@ -168,8 +214,8 @@ function RollLayout({
 
             <section className="stage">
                 <div className="portrait-frame">
-                    <img src={img1} alt="" className="box_vocal_img_1" />
-                    {/* <img src={img2} alt="" className="box_vocal_img_1" /> */}
+                    <img src={img1} alt="" className="portrait-photo" />
+                    <img src={img2} alt="" className="portrait-photo" />
                     <HeartFly />
                 </div>
                 {promptReady ? (
@@ -193,7 +239,7 @@ function RollLayout({
                         <ul className="shortcut-list">
                             <li><kbd>Space</kbd> Roll</li>
                             <li><kbd className="key-grave">`</kbd> Switch language</li>
-                            <li><kbd>T</kbd> Reveal</li>
+                            <li><kbd>T</kbd> Translate</li>
                             <li><kbd>R</kbd> Remove</li>
                         </ul>
                     </div>

@@ -34,5 +34,5 @@
 .lang-switch button.is-on {
     background: white;
     color: var(--teal-deep);
-    box-shadow: 0 1px 2px rgba(55, 42, 22, 0.08);
+    box-shadow: 0 1px 3px rgba(26, 88, 68, 0.12);
 }

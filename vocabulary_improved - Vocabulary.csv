@@ -1,0 +1,221 @@
+_id,English,Type,Vietnamese,Group
+0,exceed,verb,vượt quá,exceed
+1,favor,verb,ủng hộ,favor
+2,favor,noun,dấu hiệu / sự ưu ái,favor
+3,associate,verb,kết hợp,associate
+4,associate,noun,bạn bè / cộng sự,associate
+5,appropriate,adjective,phù hợp,appropriate
+6,offend,verb,xúc phạm,offend
+7,consequence,noun,hệ quả,consequence
+8,suddenly,adverb,đột ngột,sudden
+9,sense,noun,giác quan,sense
+10,tense,adjective,không thoải mái - căng thẳng,tense
+11,hypothesis,noun,giả thuyết,hypothesis
+12,acquaintance,noun,người quen,acquaint
+13,bruise,noun,bầm tím,bruise
+14,guarantee,noun,sự đảm bảo,guarantee
+15,guarantee,verb,đảm bảo,guarantee
+16,adjacent,adjective,liền kề,adjacent
+17,recollect,verb,nhớ lại,recollect
+18,clarify,verb,làm rõ,clarify
+19,consider,verb,coi như - cân nhắc,consider
+20,similarity,noun,sự tương tự,similar
+21,peculiar,adjective,kỳ lạ,peculiar
+22,eligible,adjective,đạt chuẩn - đủ điều kiện,eligible
+23,enclose,verb,kèm theo,enclose
+24,regular,noun,khách quen,regular
+25,regular,adjective,thường xuyên,regular
+26,infer,verb,suy luận,infer
+27,intend,verb,có ý định,intend
+28,certain,adjective,chắc chắn,certain
+29,incident,noun,sự cố - sự việc bất ngờ,incident
+30,reputation,noun,danh tiếng,reputation
+31,construct,verb,xây dựng,construct
+32,attract,verb,thu hút,attract
+33,indicate,verb,biểu thị,indicate
+34,attached,adjective,đính kèm,attach
+35,attach,verb,gắn - buộc - kết nối,attach
+36,comprise,verb,bao gồm,comprise
+37,combination,noun,sự kết hợp,combine
+38,sufficient,adjective,đầy đủ,sufficient
+39,instantiate,verb,khởi tạo,instantiate
+40,allocate,verb,phân bổ - chỉ định,allocate
+41,prerequisite,noun,điều kiện tiên quyết,prerequisite
+42,investigate,verb,điều tra,investigate
+43,repetitive,adjective,lặp đi lặp lại,repeat
+44,potential,adjective,tiềm năng,potential
+45,potential,noun,tiềm năng,potential
+46,executive,adjective,điều hành,execute
+47,executive,noun,giám đốc điều hành,execute
+48,crucial,adjective,cực kỳ quan trọng,crucial
+49,sequential,adjective,tuần tự,sequence
+50,consecutive,adjective,liên tiếp,consecutive
+51,preceding,adjective,trước đó,precede
+52,mutual,adjective,lẫn nhau - qua lại,mutual
+53,encourage,verb,khuyến khích,encourage
+54,concentrate,verb,tập trung,concentrate
+55,assume,verb,cho rằng - giả định,assume
+56,conceive,verb,tưởng tượng - hình dung,conceive
+57,wide,adjective,rộng - rộng lớn,wide
+58,amend,verb,sửa đổi - cải thiện,amend
+59,substance,noun,vật chất - nội dung chính,substance
+60,substantial,adjective,đáng kể,substance
+61,persist,verb,kiên trì,persist
+62,prolong,verb,kéo dài,prolong
+63,emerge,verb,hiện ra - xuất hiện,emerge
+64,individual,noun,cá nhân,individual
+65,individual,adjective,riêng lẻ / cá nhân,individual
+66,adjust,verb,điều chỉnh,adjust
+67,acquisition,noun,sự mua lại - sự thu được,acquire
+68,regard,verb,xem xét / lưu tâm,regard
+69,regard,noun,sự tôn trọng / mối quan tâm,regard
+70,conduct,verb,tiến hành / điều khiển,conduct
+71,conduct,noun,hạnh kiểm / cách cư xử,conduct
+72,confidential,adjective,bảo mật - mật,confident
+73,prevalent,adjective,thịnh hành - phổ biến,prevail
+74,remark,verb,nhận xét,remark
+75,remark,noun,lời nhận xét / chú ý,remark
+76,decline,verb,từ chối / suy giảm,decline
+77,decline,noun,sự suy sụp,decline
+78,concise,adjective,ngắn gọn - súc tích,concise
+79,prematurely,adverb,sớm - quá sớm,premature
+80,occasion,noun,dịp - cơ hội,occasion
+81,effort,noun,nỗ lực,effort
+82,treat with,verb phrase,đối xử với,treat
+83,postpone,verb,trì hoãn,postpone
+84,consultant,noun,tư vấn viên,consult
+85,insertion,noun,sự chèn vào - thêm vào,insert
+86,suppose,verb,giả định,suppose
+87,curious,adjective,tò mò,curious
+88,resist,verb,chống lại,resist
+89,deserve,verb,xứng đáng,deserve
+90,retrieve,verb,lấy lại,retrieve
+91,settle,verb,giải quyết - ổn định,settle
+92,fulfill,verb,thực hiện - hoàn thành,fulfill
+93,ambition,noun,tham vọng,ambition
+94,compilation,noun,sự biên soạn,compile
+95,portion,noun,phần - một phần,portion
+96,comprehensive,adjective,toàn diện,comprehend
+97,enhance,verb,tăng cường - nâng cao,enhance
+98,subsequent,adjective,tiếp theo - sau đó,subsequent
+99,paradigm,noun,khuôn mẫu - mô hình,paradigm
+100,rely on/upon,verb,trông cậy - phụ thuộc vào,rely
+101,diary,noun,nhật ký,diary
+102,erase,verb,xóa - tẩy,erase
+103,foundation,noun,nền tảng - tổ chức - quỹ,found
+104,intersect,verb,cắt nhau - giao nhau,intersect
+105,constitute,verb,cấu thành - thiết lập,constitute
+106,license,noun,giấy phép,license
+107,license,verb,cấp phép,license
+108,arbitrary,adjective,tùy ý - độc đoán,arbitrary
+109,reliable,adjective,đáng tin cậy,rely
+110,converge,verb,hội tụ,converge
+111,mediator,noun,người hòa giải,mediate
+112,impartial,adjective,vô tư - công tâm,partial
+113,empathetic,adjective,đồng cảm,empathy
+114,quarrel,verb,cãi vã,quarrel
+115,quarrel,noun,cuộc cãi vã,quarrel
+116,escalate,verb,leo thang - làm tăng lên,escalate
+117,appealing,adjective,hấp dẫn,appeal
+118,cumbersome,adjective,cồng kềnh - nặng nề,cumbersome
+119,nested,adjective,lồng nhau,nest
+120,tendency,noun,xu hướng - khuynh hướng,tend
+121,overthrow,verb,lật đổ,overthrow
+122,enforce,verb,thi hành - bắt buộc thi hành,enforce
+123,interpret,verb,giải thích - hiểu,interpret
+124,convergence,noun,sự hội tụ,converge
+125,imperative,adjective,cấp thiết,imperative
+126,imperative,noun,mệnh lệnh,imperative
+127,orchestrated,adjective,được phối hợp,orchestrate
+128,descendant,noun,hậu duệ,descend
+129,threshold,noun,ngưỡng,threshold
+130,accurate,adjective,chính xác,accurate
+131,outage,noun,mất điện - sự cố ngắt kết nối,outage
+132,profound,adjective,sâu sắc - thâm thúy,profound
+133,glitch,noun,trục trặc,glitch
+134,glitch,verb,bị trục trặc,glitch
+135,deliberate,verb,cân nhắc kỹ,deliberate
+136,deliberate,adjective,cố ý / có chủ đích,deliberate
+137,regardless,adverb,bất chấp - không quan tâm,regard
+138,criteria,noun,tiêu chuẩn (số nhiều của criterion),criterion
+139,grind,verb,mài - nghiền,grind
+140,struggle,noun,sự đấu tranh,struggle
+141,struggle,verb,cố gắng / đấu tranh,struggle
+142,subtle,adjective,tinh vi - tinh tế,subtle
+143,concession,noun,sự nhượng bộ,concede
+144,regulate,verb,điều chỉnh - quy định,regulate
+145,compromise,noun,sự thỏa hiệp,compromise
+146,compromise,verb,thỏa hiệp,compromise
+147,integrity,noun,toàn vẹn - chính trực,integrity
+148,evict,verb,đuổi ra - thu hồi (nhà),evict
+149,terminology,noun,thuật ngữ,term
+150,cringe,verb,nhăn mặt - cảm thấy xấu hổ,cringe
+151,quorum,noun,số đại biểu tối thiểu cần thiết,quorum
+152,conquer,verb,chinh phục - thống trị,conquer
+153,gradually,adverb,dần dần,gradual
+154,mature,adjective,trưởng thành,mature
+155,mature,verb,trở nên trưởng thành,mature
+156,contrast,noun,sự tương phản,contrast
+157,contrast,verb,tương phản / đối chiếu,contrast
+158,take over,verb,tiếp quản - chiếm lấy,takeover
+159,vulnerable,adjective,dễ bị tổn thương,vulnerable
+160,eavesdropping,noun,sự nghe lén,eavesdrop
+161,eavesdropping,verb,nghe lén,eavesdrop
+162,propagation,noun,sự lan truyền,propagate
+163,saturation,noun,độ bão hòa,saturate
+164,iterative,adjective,lặp đi lặp lại,iterate
+165,dense,adjective,dày đặc,dense
+166,frustrate,verb,làm nản lòng - làm hỏng,frustrate
+167,incessantly,adverb,không ngừng nghỉ,incessant
+168,metaphor,noun,ẩn dụ,metaphor
+169,sacrifice,verb,hy sinh,sacrifice
+170,sacrifice,noun,sự hy sinh,sacrifice
+171,sake,noun,vì lợi ích,sake
+172,perfectionism,noun,chủ nghĩa hoàn hảo,perfect
+173,sketch,noun,bản phác thảo,sketch
+174,sketch,verb,phác thảo,sketch
+175,glossary,noun,bảng thuật ngữ,glossary
+176,chunk,noun,phân đoạn / khối,chunk
+177,chunk,verb,chia nhỏ,chunk
+178,impatience,noun,thiếu kiên nhẫn - nóng vội,patient
+179,accelerate,verb,tăng tốc,accelerate
+180,convince,verb,thuyết phục,convince
+181,impulsive,adjective,bốc đồng - hấp tấp,impulse
+182,irritate,verb,làm cáu - chọc tức,irritate
+183,roughly,adverb,đại khái - khoảng,rough
+184,rear,verb,nuôi dưỡng / nâng lên,rear
+185,rear,noun,phía sau,rear
+186,scatter,verb,rải rác - phân tán,scatter
+187,measure,verb,đo lường,measure
+188,measure,noun,biện pháp / thước đo,measure
+189,caveat,noun,cảnh báo - điều kiện kèm theo,caveat
+190,flush,noun,sự đỏ mặt,flush
+191,flush,verb,tuôn ra / xả nước,flush
+192,flush,adjective,bằng phẳng,flush
+193,leftover,noun,phần còn thừa,left
+194,leftover,adjective,còn thừa,left
+195,scenery,noun,phong cảnh,scene
+196,hustle,noun,sự chen lấn / tất bật,hustle
+197,hustle,verb,chen lấn / tất bật,hustle
+198,bustle,noun,sự nhộn nhịp,bustle
+199,bustle,verb,nhộn nhịp / vội vàng,bustle
+200,crisp,adjective,giòn - rõ ràng - mát mẻ,crisp
+201,permit,verb,cho phép,permit
+202,permit,noun,giấy phép,permit
+203,threat,noun,mối đe dọa,threat
+204,terrestrial,adjective,thuộc về trái đất,terrestrial
+205,foster,verb,nuôi dưỡng - thúc đẩy,foster
+206,cog,noun,răng cưa (bánh răng),cog
+207,pollution,noun,sự ô nhiễm,pollute
+208,adopt,verb,nhận nuôi - chấp nhận - áp dụng,adopt
+209,bear,verb,chịu đựng - mang vác,bear
+210,conservative,adjective,bảo thủ / thận trọng,conserve
+211,conservative,noun,người bảo thủ,conserve
+212,orbit,noun,quỹ đạo,orbit
+213,orbit,verb,quay quanh,orbit
+214,vast,adjective,rộng lớn,vast
+215,debate,noun,cuộc tranh luận,debate
+216,debate,verb,tranh luận,debate
+217,superior,adjective,ưu việt,superior
+218,superior,noun,cấp trên,superior
+219,among,preposition,giữa - trong số,among

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import './App.css';
 import RollLayout from './container/RollLayout';
 import axios from 'axios';
-import { parseCSV } from './utils/common';
+import { groupWords, parseCSV, toVocabulary } from './utils/common';
 
 const DEFAULT_SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTxibTyi80mProFDfIiIBh2kpFzntDLrgQIuhnF8h9wp-Q-o6It4UhVvj_xX8crETZJuXSQvWTTxiaD/pub?output=csv"
 
@@ -31,11 +31,21 @@ function App() {
     }
     _setStatus('Loading words…')
     axios.get(url).then(res => {
-      const parsedCsvData = parseCSV(res.data).filter(row => row && (row.en || row.vi))
+      const parsedCsvData = toVocabulary(parseCSV(res.data))
       const removed = readRemoved()
       const dataList = parsedCsvData.filter(v => !removed.some(e => String(e._id) === String(v._id)))
       _setDataList(dataList)
-      _setVocal(current => (current && dataList.some(v => String(v._id) === String(current._id)) ? current : null))
+      _setVocal(current => {
+        if (!current) return null
+        const groups = groupWords(dataList)
+        return groups.find((group) =>
+          String(group._id) === String(current._id) ||
+          group.members.some((member) =>
+            String(member._id) === String(current._id) ||
+            (current.members || []).some((saved) => String(saved._id) === String(member._id))
+          )
+        ) || null
+      })
       _setStatus(dataList.length
         ? 'Sheet loaded.'
         : 'The sheet loaded, but no vocabulary rows were found.')
@@ -62,7 +72,7 @@ function App() {
           <p className="eyebrow">Vocabulary practice</p>
           <h1>Learn English</h1>
         </div>
-        <p className="app-count">{_dataList.length} in the deck</p>
+        <p className="app-count">{groupWords(_dataList).length} in the deck</p>
       </header>
       <main className="app-main">
         <RollLayout

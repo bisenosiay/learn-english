@@ -1,16 +1,17 @@
 :root {
-  --bg: #f3efe6;
-  --bg-deep: #e6dfd1;
-  --ink: #1f2421;
-  --muted: #5c655e;
-  --line: #ddd4c4;
-  --card: #fffdf8;
-  --teal: #1f6f5b;
-  --teal-deep: #143f35;
-  --coral: #e26d4a;
-  --coral-deep: #c45332;
-  --chip: #efe7d6;
-  --shadow: 0 18px 40px rgba(55, 42, 22, 0.08);
+  --bg: #eef8f3;
+  --bg-deep: #d7efe4;
+  --ink: #163028;
+  --muted: #5a7469;
+  --line: #c9e5d8;
+  --card: rgba(255, 255, 255, 0.86);
+  --teal: #2fbf93;
+  --teal-deep: #1a8f6c;
+  --coral: #ff7d66;
+  --coral-deep: #e8634d;
+  --chip: #e4f6ee;
+  --shadow: 0 18px 42px rgba(26, 88, 68, 0.1);
+  --shadow-soft: 0 8px 24px rgba(26, 88, 68, 0.07);
   --sans: "Avenir Next", "Segoe UI", sans-serif;
   --serif: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
 }
@@ -24,9 +25,9 @@ body {
   min-height: 100vh;
   color: var(--ink);
   background:
-    radial-gradient(1100px 480px at 8% -10%, #fff8ea 0%, transparent 55%),
-    radial-gradient(800px 420px at 100% 0%, #e7f3ee 0%, transparent 46%),
-    var(--bg);
+    radial-gradient(980px 420px at 6% -8%, #d9f7ea 0%, transparent 56%),
+    radial-gradient(760px 380px at 100% 4%, #ffe8e1 0%, transparent 48%),
+    linear-gradient(180deg, #f5fcf8 0%, var(--bg) 48%, #e8f5ef 100%);
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -59,3 +60,28 @@ kbd {
   font-size: 11px;
   line-height: 1.4;
 }
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--chip);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.tag-noun { background: #dff0ff; color: #1d5f98; }
+.tag-verb { background: #d8f6e8; color: #147a58; }
+.tag-adjective { background: #ffe8d2; color: #9a4d12; }
+.tag-adverb { background: #efe4ff; color: #6a3d97; }
+.tag-preposition { background: #ffe1db; color: #a23a28; }
+.tag-verb-phrase { background: #d7f4f7; color: #0d6b79; }
+.tag-empty { opacity: 0.7; }
