@@ -212,6 +212,10 @@
     box-shadow: none;
 }
 
+.mobile-roll {
+    display: none;
+}
+
 @media (max-width: 740px) {
     .source-card {
         grid-template-columns: 1fr;
@@ -219,10 +223,25 @@
 
     .stage {
         order: 1;
+        scroll-margin-top: 12px;
     }
 
     .roll_layout {
         order: 2;
+    }
+
+    .desktop-roll {
+        display: none;
+    }
+
+    .mobile-roll {
+        display: flex;
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .stage-empty .mobile-roll {
+        margin-top: 18px;
     }
 }
 

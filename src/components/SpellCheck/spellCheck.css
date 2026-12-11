@@ -1,0 +1,266 @@
+.spell-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgba(18, 42, 34, 0.42);
+    backdrop-filter: blur(4px);
+}
+
+.spell-modal {
+    width: min(100%, 560px);
+    max-height: min(92vh, 720px);
+    overflow: auto;
+    padding: 22px 22px 20px;
+    border: 1px solid rgba(201, 229, 216, 0.95);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: var(--shadow);
+}
+
+.spell-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.spell-kicker {
+    margin: 0 0 4px;
+    color: var(--teal-deep);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.spell-head h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+}
+
+.spell-close {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: white;
+    color: var(--ink);
+    font-size: 24px;
+    line-height: 1;
+}
+
+.spell-close:hover {
+    background: #e9f8f1;
+}
+
+.spell-empty {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.spell-prompt {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin-bottom: 16px;
+}
+
+.spell-vi {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(26px, 5vw, 34px);
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.spell-length {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.spell-otp {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 4px;
+}
+
+.spell-otp-cell {
+    width: 42px;
+    height: 48px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: white;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: lowercase;
+    caret-color: var(--teal-deep);
+}
+
+.spell-otp-cell:focus {
+    outline: none;
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(47, 191, 147, 0.18);
+}
+
+.spell-otp-cell.is-locked,
+.spell-otp-cell:disabled {
+    background: #dff5ea;
+    border-color: rgba(47, 191, 147, 0.35);
+    color: var(--teal-deep);
+    cursor: default;
+    opacity: 1;
+}
+
+.spell-otp-cell.is-wrong {
+    border-color: #e5735f;
+    background: #fff1ed;
+    color: #b34634;
+    box-shadow: 0 0 0 3px rgba(229, 115, 95, 0.14);
+}
+
+.spell-otp.is-right .spell-otp-cell {
+    border-color: var(--teal);
+    background: #e8f8f1;
+    color: var(--teal-deep);
+    box-shadow: 0 0 0 3px rgba(47, 191, 147, 0.14);
+}
+
+.spell-gap {
+    width: 14px;
+    height: 48px;
+}
+
+.spell-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 18px;
+    height: 48px;
+    color: var(--muted);
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.spell-result {
+    min-height: 1.4em;
+    margin: 12px 0 0;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.spell-result.is-muted {
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.spell-result.is-wrong {
+    color: #b34634;
+}
+
+.spell-result.is-right {
+    color: var(--teal-deep);
+}
+
+.spell-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.spell-actions .primary,
+.spell-actions .ghost {
+    height: 44px;
+    padding: 0 16px;
+    border-radius: 14px;
+    font-weight: 700;
+}
+
+.spell-actions .primary {
+    border: 0;
+    background: linear-gradient(180deg, #49cfa0 0%, var(--teal) 100%);
+    color: white;
+    box-shadow: 0 10px 18px rgba(47, 191, 147, 0.28);
+}
+
+.spell-actions .primary:hover {
+    background: linear-gradient(180deg, var(--teal) 0%, var(--teal-deep) 100%);
+}
+
+.spell-actions .ghost {
+    border: 1px solid var(--line);
+    background: white;
+    color: var(--ink);
+}
+
+.spell-actions .ghost:hover {
+    background: #e9f8f1;
+}
+
+.spell-actions .dictionary-link {
+    display: inline-flex;
+    align-items: center;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: white;
+    color: var(--teal-deep);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.spell-actions .dictionary-link:hover {
+    background: #e9f8f1;
+}
+
+@media (max-width: 520px) {
+    .spell-modal {
+        padding: 18px 16px 16px;
+        border-radius: 20px;
+    }
+
+    .spell-otp {
+        gap: 6px;
+    }
+
+    .spell-otp-cell {
+        width: 36px;
+        height: 44px;
+        font-size: 20px;
+        border-radius: 10px;
+    }
+
+    .spell-length {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .spell-actions .primary,
+    .spell-actions .ghost,
+    .spell-actions .dictionary-link {
+        flex: 1 1 calc(50% - 10px);
+        justify-content: center;
+    }
+}

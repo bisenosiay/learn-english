@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 import RollLayout from './container/RollLayout';
+import SpellCheck from './components/SpellCheck/SpellCheck';
 import axios from 'axios';
 import { groupWords, parseCSV, toVocabulary } from './utils/common';
 
@@ -22,6 +23,7 @@ function App() {
   const [_meaning, _setMeaning] = useState(false)
   const [_url, _setUrl] = useState(() => localStorage.getItem("url") || DEFAULT_SHEET_URL)
   const [_status, _setStatus] = useState('')
+  const [_spellOpen, _setSpellOpen] = useState(false)
 
   const fetchData = () => {
     const url = (_url || localStorage.getItem("url") || DEFAULT_SHEET_URL).trim()
@@ -72,8 +74,23 @@ function App() {
           <p className="eyebrow">Vocabulary practice</p>
           <h1>Learn English</h1>
         </div>
-        <p className="app-count">{groupWords(_dataList).length} in the deck</p>
+        <div className="app-header-actions">
+          <button
+            type="button"
+            className="spell-open-btn"
+            onClick={() => _setSpellOpen(true)}
+            disabled={!_dataList.length}
+          >
+            Spell check
+          </button>
+          <p className="app-count">{groupWords(_dataList).length} in the deck</p>
+        </div>
       </header>
+      <SpellCheck
+        open={_spellOpen}
+        onClose={() => _setSpellOpen(false)}
+        words={_dataList}
+      />
       <main className="app-main">
         <RollLayout
           __setLanguage={_setLanguage}

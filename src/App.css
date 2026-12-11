@@ -35,6 +35,36 @@
   line-height: 0.95;
 }
 
+.app-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.spell-open-btn {
+  height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #49cfa0 0%, var(--teal) 100%);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 8px 16px rgba(47, 191, 147, 0.24);
+}
+
+.spell-open-btn:hover {
+  background: linear-gradient(180deg, var(--teal) 0%, var(--teal-deep) 100%);
+}
+
+.spell-open-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
 .app-count {
   margin: 0;
   padding: 8px 14px;

@@ -26,11 +26,18 @@ function RollLayout({
     const [query, setQuery] = useState("")
     const [expandTypes, setExpandTypes] = useState(false)
     const visibleRef = useRef([])
+    const stageRef = useRef(null)
     const languageRef = useRef(__language)
     const setLanguageRef = useRef(__setLanguage)
     const setVocalRef = useRef(__setVocal)
     const setMeaningRef = useRef(__setMeaning)
     const lastIdRef = useRef(null)
+
+    const focusStage = () => {
+        if (typeof window === "undefined") return
+        if (!window.matchMedia("(max-width: 740px)").matches) return
+        stageRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })
+    }
 
     const needle = query.trim().toLowerCase()
     const matches = (vocal) =>
@@ -72,12 +79,14 @@ function RollLayout({
         lastIdRef.current = pick._id
         setVocalRef.current(pick)
         setMeaningRef.current(false)
+        focusStage()
     }
 
     const handlePick = (vocal) => {
         lastIdRef.current = vocal._id
         __setVocal(vocal)
         __setMeaning(false)
+        focusStage()
     }
 
     const toggleExpand = () => {
@@ -203,7 +212,7 @@ function RollLayout({
 
                 <button
                     type="button"
-                    className="roll_layout_btn"
+                    className="roll_layout_btn desktop-roll"
                     onClick={handleRandom}
                     disabled={!visible.length}
                 >
@@ -212,7 +221,7 @@ function RollLayout({
                 </button>
             </div>
 
-            <section className="stage">
+            <section className="stage" ref={stageRef}>
                 <div className="portrait-frame">
                     <img src={img1} alt="" className="portrait-photo" />
                     <img src={img2} alt="" className="portrait-photo" />
@@ -227,6 +236,8 @@ function RollLayout({
                         __setMeaning={__setMeaning}
                         __meaning={__meaning}
                         __onRoll={handleRandom}
+                        __canRoll={Boolean(visible.length)}
+                        __rollLabel={needle ? "Roll a match" : "Roll a word"}
                     />
                 ) : (
                     <div className="stage-empty">
@@ -236,6 +247,15 @@ function RollLayout({
                             The list follows the language you pick. Roll hides the translation until you reveal it.
                             Click any row to practice that word.
                         </p>
+                        <button
+                            type="button"
+                            className="roll_layout_btn mobile-roll"
+                            onClick={handleRandom}
+                            disabled={!visible.length}
+                        >
+                            {needle ? "Roll a match" : "Roll a word"}
+                            <kbd>Space</kbd>
+                        </button>
                         <ul className="shortcut-list">
                             <li><kbd>Space</kbd> Roll</li>
                             <li><kbd className="key-grave">`</kbd> Switch language</li>

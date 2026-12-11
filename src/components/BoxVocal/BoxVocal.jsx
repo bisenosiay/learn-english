@@ -3,7 +3,17 @@ import './boxVocal.css'
 import { typeClass, typeLabel } from '../../utils/common'
 
 
-function BoxVocal({ __vocal, __setVocal, __setDataList, __language, __meaning, __setMeaning, __onRoll }) {
+function BoxVocal({
+    __vocal,
+    __setVocal,
+    __setDataList,
+    __language,
+    __meaning,
+    __setMeaning,
+    __onRoll,
+    __canRoll = true,
+    __rollLabel = "Roll a word",
+}) {
     const vocalRef = useRef(__vocal)
     const setVocalRef = useRef(__setVocal)
     const setDataListRef = useRef(__setDataList)
@@ -157,10 +167,19 @@ function BoxVocal({ __vocal, __setVocal, __setDataList, __language, __meaning, _
                 </div>
             )}
             <div className="box_actions">
+                <button
+                    type="button"
+                    className="roll_layout_btn mobile-roll"
+                    onClick={__onRoll}
+                    disabled={!__canRoll}
+                >
+                    {__rollLabel}
+                    <kbd>Space</kbd>
+                </button>
                 <button type="button" className="primary" onClick={() => __setMeaning(pre => !pre)}>
                     {translateLabel} <kbd>T</kbd>
                 </button>
-                <button type="button" onClick={__onRoll}>
+                <button type="button" className="desktop-next" onClick={__onRoll} disabled={!__canRoll}>
                     Next <kbd>Space</kbd>
                 </button>
                 <button type="button" className="danger" onClick={handleRemove}>
